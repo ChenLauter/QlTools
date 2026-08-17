@@ -1,8 +1,10 @@
+
+
 # QLTools
 
 ## 简介
 
-一个基于[青龙面板](https://github.com/whyour/qinglong)Api的App，支持Android、iOS
+一个基于[青龙面板](https://github.com/whyour/qinglong)Api的Flutter App，支持Android、iOS
 
 ## 免责声明
 
